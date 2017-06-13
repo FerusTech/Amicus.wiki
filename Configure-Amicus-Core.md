@@ -1,5 +1,3 @@
-# Configure Amicus Core
-
 ```hocon
 # This is the default data-store configuration for all Amicus plugins.
 default {
